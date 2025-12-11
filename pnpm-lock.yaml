@@ -1,0 +1,35 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@opencode-ai/plugin':
+        specifier: ^1.0.149
+        version: 1.0.149
+
+packages:
+
+  '@opencode-ai/plugin@1.0.149':
+    resolution: {integrity: sha512-WzzQlxovvBjnoM4982FzvWufYak/MnDJ1izdsFRrYtC+1hXSGh0EVRcKNqSir7p6FTQXQ47J1TqhC9eu1O8aFA==}
+
+  '@opencode-ai/sdk@1.0.149':
+    resolution: {integrity: sha512-8YAms4qqD5LZCToXdMkq1pHJ2Sf9ZjQonhVvkrh+MsZMiZ2v51z9L2sFszxp+9C+VRaw4oLIi1srnn6PX2ob4g==}
+
+  zod@4.1.8:
+    resolution: {integrity: sha512-5R1P+WwQqmmMIEACyzSvo4JXHY5WiAFHRMg+zBZKgKS+Q1viRa0C1hmUKtHltoIFKtIdki3pRxkmpP74jnNYHQ==}
+
+snapshots:
+
+  '@opencode-ai/plugin@1.0.149':
+    dependencies:
+      '@opencode-ai/sdk': 1.0.149
+      zod: 4.1.8
+
+  '@opencode-ai/sdk@1.0.149': {}
+
+  zod@4.1.8: {}
