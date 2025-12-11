@@ -14,6 +14,16 @@ pnpm install-plugin
 npm run install-plugin
 ```
 
+## Usage
+
+Once installed, the plugin will automatically:
+
+1. Load when OpenCode starts
+2. Create the log directory if it doesn't exist
+3. Log all TUI toasts to the configured NDJSON file
+
+Restart OpenCode after installation for the plugin to take effect.
+
 ## Configuration
 
 ### Custom Log Location
@@ -42,16 +52,6 @@ Example log entry:
 	"type": "success"
 }
 ```
-
-## Usage
-
-Once installed, the plugin will automatically:
-
-1. Load when OpenCode starts
-2. Log all TUI toasts to the configured NDJSON file
-3. Create the log directory if it doesn't exist
-
-Restart OpenCode after installation for the plugin to take effect.
 
 ## Note
 

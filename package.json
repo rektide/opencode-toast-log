@@ -1,11 +1,12 @@
 {
 	"name": "opencode-toast-log",
 	"version": "1.0.0",
-	"description": "",
-	"main": "index.js",
+	"description": "Create a log of all toasts that appear in OpenCode",
+	"main": "opencode-toast-log.ts",
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1",
-		"install-plugin": "./install.sh"
+		"install-plugin": "./install.sh",
+		"build": "tsc --noEmit --isolatedDeclarations"
 	},
 	"repository": {
 		"type": "git",
