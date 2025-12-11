@@ -30,6 +30,7 @@ export const ToastLogPlugin = async ({
 
 		const logEntry = {
 			timestamp: new Date().toISOString(),
+			project,
 			...toastData,
 		}
 
