@@ -17,5 +17,10 @@
 	"module": "opencode-toast-log.js",
 	"dependencies": {
 		"@opencode-ai/plugin": "^1.0.149"
+	},
+	"devDependencies": {
+		"@types/node": "^25.0.0",
+		"oxfmt": "^0.17.0",
+		"typescript": "^5.9.3"
 	}
 }
